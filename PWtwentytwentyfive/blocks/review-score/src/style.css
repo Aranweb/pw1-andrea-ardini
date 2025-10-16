@@ -1,0 +1,17 @@
+.review-rating-block {
+  padding: 1em;
+  text-align: center;
+  border-radius: 8px;
+  min-height: 80px;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  font-size: 2rem;
+}
+
+.star {
+  color: var(--star-color);
+}

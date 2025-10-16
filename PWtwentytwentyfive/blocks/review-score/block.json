@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "title": "Punteggio recensione",
+  "name": "aran/review-score",
+  "description": "Il blocco permette di inserire una recensione tramite delle stelle con step di 0,5 fino ad un massimo di 5 punti",
+  "category": "aran",
+  "icon": "star-half",
+  "textdomain": "aran",
+  "editorScript": "file:./build/index.js",
+  "viewScript": "file:./assets/js/script.js",
+  "editorStyle": "file:./assets/css/editor.css",
+  "style": "file:./src/style.css",
+  "attributes": {
+    "rating": {
+      "type": "number",
+      "default": 2.5
+    },
+    "starColor": {
+      "type": "string",
+      "default": "#FFEE58"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#111111"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  }
+}

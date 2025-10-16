@@ -1,0 +1,24 @@
+{
+  "name": "review-score",
+  "description": "How-to: https://developer.wordpress.org/block-editor/how-to-guides/javascript/js-build-setup/",
+  "main": "build/index.js",
+  "scripts": {
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "author": "Andrea Ardini",
+  "license": "GPL-3.0-or-later",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@wordpress/i18n": "5.22.0",
+    "@wordpress/scripts": "30.15.0",
+    "install": "0.13.0"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^6.5.0",
+    "@fortawesome/free-regular-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.5.0",
+    "@fortawesome/react-fontawesome": "^0.2.0"
+  },
+  "keywords": []
+}
